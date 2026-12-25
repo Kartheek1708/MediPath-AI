@@ -1,0 +1,24 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+
+# Qdrant database
+backend/qdrant_data/
+backend/qdrant_data_backup/
+
+# Uploaded documents
+backend/uploads/
+
+# IDE
+.vscode/
+.idea/

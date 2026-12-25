@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+pymupdf
+langchain-text-splitters
+fastembed
+qdrant-client
+groq
+rank-bm25
